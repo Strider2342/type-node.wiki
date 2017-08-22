@@ -16,4 +16,4 @@ All commit messages must contain a prefix covered in brackets. The following pre
 Message of commits related to an existing issue (preferably most of the commits) should contain the ID of the related issue as a postfix covered in parenthesis.
 
 ##### A fully valid commit message should look like the following:
-`[something] i did something on this issue (TN-123)`
+`[something] i did something on this issue (#1)`

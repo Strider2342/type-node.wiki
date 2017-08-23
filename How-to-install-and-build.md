@@ -1,5 +1,5 @@
 #### Clone repository
-`git@github.com:Strider2342/type-node.git`
+`git clone git@github.com:Strider2342/type-node.git`
 
 #### Install NPM packages
 `npm install`
